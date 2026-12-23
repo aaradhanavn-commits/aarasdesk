@@ -1,0 +1,149 @@
+{
+  "_help": "kind: milestone (main stop; add tag + madeMe to appear in the 'What it made me' column) | sidequest | award | move (the plane) | next. area: education | work (used by the filters). Entries appear in this order.",
+  "entries": [
+    {
+      "kind": "milestone",
+      "area": "education",
+      "when": "2017–2021",
+      "title": "B.Tech Biotechnology, SASTRA",
+      "did": "First-class distinction (7.69/10), plus an in-plant traineeship at Bioklone in 2019.",
+      "tag": "Evidence first",
+      "madeMe": "Someone who reads the evidence before the opinion."
+    },
+    {
+      "kind": "milestone",
+      "area": "work",
+      "when": "Apr–Aug 2021",
+      "title": "Technical writer intern, Zoho",
+      "did": "Wrote product documentation for people who would rather not read it.",
+      "tag": "Plain explainer",
+      "madeMe": "Someone who explains complicated things simply."
+    },
+    {
+      "kind": "milestone",
+      "area": "work",
+      "when": "Aug 2021–Feb 2022",
+      "title": "Sales intern, Cambrionics Life Sciences",
+      "did": "Spoke to customers and learned what they actually asked for.",
+      "tag": "Need-finder",
+      "madeMe": "Someone who asks what people actually need."
+    },
+    {
+      "kind": "milestone",
+      "area": "work",
+      "when": "Jan 2022–Aug 2025",
+      "title": "Neurostellar",
+      "did": "Four years across four roles, from intern to CX behavioural insights lead: onboarding, exhibitions, a website and a 50-unit production run.",
+      "tag": "Connector",
+      "madeMe": "A generalist who connects research, product and delivery.",
+      "steps": [
+        {
+          "role": "Intern",
+          "text": "Learned the product, the users and the spreadsheets."
+        },
+        {
+          "role": "Specialist, Business Operations",
+          "text": "Onboarding cohorts and customer support."
+        },
+        {
+          "role": "Business Generalist",
+          "text": "Website, exhibitions and go-to-market."
+        },
+        {
+          "role": "CX Behavioural Insights Lead",
+          "text": "Customer discovery and tailored reports."
+        }
+      ]
+    },
+    {
+      "kind": "sidequest",
+      "area": "work",
+      "when": "2022",
+      "title": "Bengaluru Tech Summit",
+      "did": "Event coordination, assets and booth operations."
+    },
+    {
+      "kind": "sidequest",
+      "area": "work",
+      "when": "2024",
+      "title": "GITEX Global",
+      "did": "International exhibition. 250+ leads."
+    },
+    {
+      "kind": "sidequest",
+      "area": "work",
+      "when": "2024",
+      "title": "Guest talk",
+      "did": "To 100 students on the SDGs, startups and neurotechnology."
+    },
+    {
+      "kind": "sidequest",
+      "area": "work",
+      "when": "2025",
+      "title": "CES",
+      "did": "International exhibition. 480+ leads."
+    },
+    {
+      "kind": "move",
+      "when": "Sept 2025",
+      "title": "India to the UK"
+    },
+    {
+      "kind": "milestone",
+      "area": "education",
+      "when": "Sept 2025–Sept 2026",
+      "title": "MSc Behavioural Science, University of Glasgow",
+      "did": "Full-tuition scholarship. Finished with a Merit.",
+      "tag": "Behavioural scientist",
+      "madeMe": "A behavioural scientist."
+    },
+    {
+      "kind": "sidequest",
+      "area": "work",
+      "when": "Feb–Mar 2026",
+      "title": "Aara's Archive",
+      "did": "Started writing in public."
+    },
+    {
+      "kind": "sidequest",
+      "area": "work",
+      "when": "Feb–Mar 2026",
+      "title": "G4S safety steward",
+      "did": "A side job alongside the MSc."
+    },
+    {
+      "kind": "award",
+      "area": "education",
+      "when": "May–Jun 2026",
+      "title": "Adam Smith Skills Award Plus"
+    },
+    {
+      "kind": "award",
+      "area": "education",
+      "when": "May–Jun 2026",
+      "title": "Gold Volunteering Award",
+      "did": "100 volunteering hours."
+    },
+    {
+      "kind": "award",
+      "area": "education",
+      "when": "May–Jun 2026",
+      "title": "BCBR conference",
+      "did": "Behavioural research community."
+    },
+    {
+      "kind": "milestone",
+      "area": "work",
+      "when": "Sept 2026–now",
+      "title": "Feminaura Plus and Interhuman AI",
+      "did": "Consultant on a behavioural framework, and annotation intern. Welcome Team Assistant on the side.",
+      "tag": "Practitioner",
+      "madeMe": "Someone doing the job, not just the degree."
+    },
+    {
+      "kind": "next",
+      "when": "Now",
+      "title": "Next project"
+    }
+  ]
+}

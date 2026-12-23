@@ -1,0 +1,287 @@
+{
+  "_help": "Dashboard. cards: number counts up on load. viz types: dots {n,size,label} | bars {rows:[{label,value,max,text,color}]} | split {a:{n,label},b:{n,label}} | chips {items} | boxes {items}. depth for tools: deep | working. Mark unverified figures with \"reported\": true.",
+  "tabs": [
+    {
+      "id": "Numbers",
+      "label": "Impact in context"
+    },
+    {
+      "id": "Tools",
+      "label": "Tools"
+    }
+  ],
+  "brand": [
+    "Aara",
+    "/ dashboard"
+  ],
+  "updated": "Updated Dec 2026",
+  "intro": "Four years at a wearable startup, plus an MSc. Most of these are small-team, hands-on numbers, so each one links to the project behind it.",
+  "cards": [
+    {
+      "theme": "systems",
+      "project": "onboarding",
+      "linkLabel": "Onboarding 300+ Wearable Users",
+      "number": 300,
+      "suffix": "+",
+      "label": "users onboarded and supported",
+      "context": "I supported users across five field cohorts, using support conversations and usage patterns to find and fix friction.",
+      "viz": {
+        "type": "dots",
+        "n": 5,
+        "label": "5 field cohorts"
+      },
+      "soWhat": "A reported drop in first-week support queries, and about 30% recovery in 14-day engagement from the month-one low. Operational tracking, not a controlled experiment.",
+      "reported": true
+    },
+    {
+      "theme": "systems",
+      "project": "b2b-gtm",
+      "linkLabel": "B2B Go-to-market",
+      "number": 60,
+      "suffix": "+",
+      "label": "reports generated",
+      "context": "50+ participant reports for a workplace programme, and 10 tailored insight reports for athletes. Automating the participant reports took each from around 2 hours to about 5 minutes.",
+      "viz": {
+        "type": "bars",
+        "rows": [
+          {
+            "label": "Before",
+            "value": 120,
+            "max": 120,
+            "text": "2 hrs",
+            "color": "#E0966A"
+          },
+          {
+            "label": "After",
+            "value": 5,
+            "max": 120,
+            "text": "5 min"
+          }
+        ]
+      },
+      "soWhat": "About 10 hours a week saved per project, across 5 projects."
+    },
+    {
+      "theme": "systems",
+      "project": "supply-chain",
+      "linkLabel": "From Prototype to 50 Units",
+      "number": 50,
+      "suffix": "",
+      "label": "units in the production run",
+      "context": "Six prototype iterations on my own, three more with a project partner, then a small production run with vendors and manufacturers.",
+      "viz": {
+        "type": "split",
+        "a": {
+          "n": 6,
+          "label": "solo"
+        },
+        "b": {
+          "n": 3,
+          "label": "with a partner"
+        }
+      },
+      "soWhat": "A beta wearable that could actually be made, delivered and used."
+    },
+    {
+      "theme": "gtm",
+      "project": "exhibitions",
+      "linkLabel": "The Exhibition Floor",
+      "number": 730,
+      "suffix": "+",
+      "label": "leads across GITEX and CES",
+      "context": "Operations, interactive demos and lead capture at GITEX 2024 and CES 2025, after supporting Bengaluru Tech Summit in 2022.",
+      "viz": {
+        "type": "bars",
+        "rows": [
+          {
+            "label": "GITEX 2024",
+            "value": 250,
+            "max": 480,
+            "text": "250+",
+            "color": "#9A4F22"
+          },
+          {
+            "label": "CES 2025",
+            "value": 480,
+            "max": 480,
+            "text": "480+",
+            "color": "#9A4F22"
+          }
+        ]
+      },
+      "soWhat": "Five partnership opportunities."
+    },
+    {
+      "theme": "product",
+      "project": "elite-performer",
+      "linkLabel": "Elite Performers, Better Questions",
+      "number": 20,
+      "suffix": "+",
+      "label": "customer interviews",
+      "context": "Discovery with athletes, coaches and sports professionals, plus four validation sessions and three stakeholder presentations. Findings became ten tailored insight reports.",
+      "viz": {
+        "type": "dots",
+        "n": 20,
+        "size": "sm"
+      },
+      "soWhat": "Helped clarify the sports segment and informed the decision to bring in a dedicated sports expert."
+    },
+    {
+      "theme": "product",
+      "project": "feminaura",
+      "linkLabel": "Feminaura: Reflection That Feels Like Care",
+      "number": 4,
+      "suffix": "",
+      "label": "products reviewed or contributed to",
+      "context": "UX review and research input across 2 apps, 1 web app and 1 desktop site, including Neurostellar Orbit and Feminaura.",
+      "viz": {
+        "type": "boxes",
+        "items": [
+          "App",
+          "App",
+          "Web app",
+          "Desktop site"
+        ]
+      },
+      "soWhat": "Research, prototypes, design review and copy. Not final UI ownership."
+    }
+  ],
+  "also": [
+    "93 participants in my MSc experiment, from 246 responses",
+    "10 science blogs and 3 videos",
+    "10 academic conferences [list to add]"
+  ],
+  "note": "Figures marked reported are not independently verified.",
+  "tools": [
+    {
+      "name": "Research",
+      "items": [
+        {
+          "name": "Qualtrics",
+          "depth": "deep"
+        },
+        {
+          "name": "Python",
+          "depth": "working"
+        },
+        {
+          "name": "R and RStudio",
+          "depth": "working"
+        },
+        {
+          "name": "Claude",
+          "depth": "working"
+        },
+        {
+          "name": "Perplexity",
+          "depth": "working"
+        },
+        {
+          "name": "NotebookLM",
+          "depth": "working"
+        },
+        {
+          "name": "Google Scholar",
+          "depth": "working"
+        }
+      ]
+    },
+    {
+      "name": "Data and operations",
+      "items": [
+        {
+          "name": "Excel",
+          "depth": "working"
+        },
+        {
+          "name": "Google Sheets",
+          "depth": "working"
+        },
+        {
+          "name": "Zoho Bigin and Books",
+          "depth": "deep"
+        },
+        {
+          "name": "Airtable",
+          "depth": "working"
+        },
+        {
+          "name": "Apps Script",
+          "depth": "working"
+        },
+        {
+          "name": "Notion",
+          "depth": "working"
+        }
+      ]
+    },
+    {
+      "name": "Design and web",
+      "items": [
+        {
+          "name": "Wix",
+          "depth": "deep"
+        },
+        {
+          "name": "Figma",
+          "depth": "working"
+        },
+        {
+          "name": "Framer",
+          "depth": "working"
+        },
+        {
+          "name": "Canva",
+          "depth": "working"
+        }
+      ]
+    },
+    {
+      "name": "Hardware",
+      "items": [
+        {
+          "name": "3D printing",
+          "depth": "deep"
+        },
+        {
+          "name": "CAD",
+          "depth": "working"
+        },
+        {
+          "name": "laser cutting",
+          "depth": "working"
+        },
+        {
+          "name": "soldering",
+          "depth": "working"
+        }
+      ]
+    },
+    {
+      "name": "AI workflow",
+      "items": [
+        {
+          "name": "Anthropic API with Sheets, Docs and Apps Script",
+          "depth": "working"
+        }
+      ]
+    }
+  ],
+  "evaluated": {
+    "title": "Evaluated only",
+    "sub": "Assessed, not adopted.",
+    "items": [
+      "Monday.com",
+      "ClickUp",
+      "Asana",
+      "Atlassian",
+      "Zoho Projects",
+      "Salesforce",
+      "Freshdesk",
+      "Zoho CRM",
+      "HubSpot",
+      "Stripe",
+      "Paytm"
+    ]
+  }
+}

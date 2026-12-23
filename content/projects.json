@@ -1,0 +1,307 @@
+{
+  "_help": "The ten projects. theme must be one of the keys under 'themes'. did / changed / lead can hold several paragraphs: separate them with </p><p>. Add or remove projects freely; order here is the order on the site.",
+  "themes": {
+    "research": {
+      "name": "Research",
+      "blurb": "finding out what is true, what might be true, and how sure we can be."
+    },
+    "product": {
+      "name": "Product",
+      "blurb": "shaping what gets built, how it works, and whether it makes sense to the person using it."
+    },
+    "gtm": {
+      "name": "Go-to-market",
+      "blurb": "getting the thing out of the building, in front of people, and into a conversation."
+    },
+    "systems": {
+      "name": "Systems and delivery",
+      "blurb": "the less glamorous work that makes the interesting work possible."
+    }
+  },
+  "projects": [
+    {
+      "slug": "ai-vs-human",
+      "theme": "research",
+      "title": "Your App, Your Habits",
+      "hook": "Does knowing that health advice came from AI change how willing we are to act on it?",
+      "lead": "Health apps are increasingly using AI to deliver lifestyle recommendations. But does the source label affect whether people take that advice seriously?</p><p>For my MSc dissertation at the University of Glasgow, I tested whether people responded differently to the same health recommendation when it was labelled as AI-generated rather than human-generated.",
+      "problem": "Health advice is only useful if people are willing to consider it. I wanted to understand whether the perceived source of a recommendation changes how much people feel they need to change their routines, and whether trust in the app or previous app use makes a difference.",
+      "role": "I designed and ran the experimental study as part of my MSc in Behavioural Science, under the supervision of Dr Federica Farolfi.",
+      "did": "I built a between-subjects experiment in Qualtrics. Participants saw the same lifestyle recommendation, with the source label varied between AI and human. I measured perceived need for routine change, alongside app trust and previous app use.</p><p>I collected 246 responses and applied the study's eligibility criteria to arrive at a final analytical sample of 93. I then analysed the results, including the main effect, moderation by app trust and exploratory work on perceived relatability.</p><p>The headline result was not the neat AI-versus-human difference I might have hoped for. The source label did not produce a statistically significant effect on perceived need to change routines, and app trust did not significantly moderate that relationship.",
+      "changed": "The study made me think more carefully about what a null result can and cannot tell us. A source label, on its own, may not be enough to explain how people respond to health advice. The recommendation, the person receiving it and the context in which it appears all matter.</p><p>It also gave me a much more practical appreciation of experimental design: the question, the manipulation, the sample and the analysis have to hold together before the findings can mean anything.",
+      "skills": [
+        "Experimental design",
+        "Behavioural research",
+        "Qualtrics",
+        "R and Python",
+        "Statistical analysis",
+        "Research communication"
+      ],
+      "evidence": [],
+      "note": "",
+      "micro": "Same advice. Different label. What actually changes?",
+      "images": []
+    },
+    {
+      "slug": "procrastination",
+      "theme": "research",
+      "title": "Procrastination Is a Learning Problem",
+      "hook": "A literature review on the neuroscience and psychology of putting things off.",
+      "lead": "I started with a familiar question: why do we procrastinate even when we know perfectly well that we have things to do?</p><p>The usual answer is time management. The research suggested a more interesting one.",
+      "problem": "Procrastination is often treated as a failure of planning or discipline. But that explanation misses the emotional, motivational and learning processes that shape whether we start a task in the first place.",
+      "role": "I conducted a literature review for my MSc, bringing together research on procrastination, habit formation and the neural systems involved in decision-making.",
+      "did": "I reviewed six core studies alongside six supporting papers, organising the evidence around four mechanisms:</p><ul><li>How we value effort and reward.</li><li>How negative emotions encourage avoidance.</li><li>How we learn from mistakes and previous experiences.</li><li>How connected we feel to our future selves.</li></ul><p>Rather than treating these as competing explanations, I looked at how they might work together to sustain procrastination.",
+      "changed": "The review shifted my understanding of procrastination from a time-management problem to a learning problem. Avoidance can be reinforced, expectations about effort and reward can be learned, and emotional regulation can influence what we do next.</p><p>It also left me with better questions about which interventions have evidence behind them, and where the research still needs to go.",
+      "skills": [
+        "Literature review",
+        "Neuroscience-informed behavioural reasoning",
+        "Evidence synthesis",
+        "Critical appraisal",
+        "Scientific writing"
+      ],
+      "evidence": [
+        {
+          "label": "My dissertation and I are in a toxic relationship",
+          "url": "https://aaradhanavenkatesan.substack.com/p/my-dissertation-and-i-are-in-a-toxic"
+        }
+      ],
+      "note": "",
+      "micro": "A small investigation into the very human art of doing it later.",
+      "images": []
+    },
+    {
+      "slug": "elite-performer",
+      "theme": "product",
+      "title": "Elite Performers, Better Questions",
+      "hook": "Turning wearable data and customer conversations into a product direction.",
+      "lead": "A wearable can collect a lot of data. That does not automatically mean it tells someone anything useful.</p><p>At Neurostellar, I worked on understanding what athletes, coaches and sports professionals actually needed from a mental-fitness product, and how physiological data could become something they could interpret and use.",
+      "problem": "The product had technical capabilities, but we needed a clearer picture of the people it was meant to serve. What did athletes want to understand? Which metrics were meaningful to them? What would make a report useful rather than just impressive-looking?",
+      "role": "I led customer discovery and reporting work across the sports segment, translating conversations and physiological data into product and business insights.",
+      "did": "I interviewed more than 20 athletes, coaches and sports professionals, followed by four validation sessions. I organised the findings into ten tailored Figma insight reports and presented the work to stakeholders on three occasions.</p><p>I looked at how EEG, HRV and related signals could be translated into cognitive and performance-oriented insights, and where the reporting experience needed to be clearer.</p><p>I also contributed to wearable validation work, including prototype development, participant recruitment, preliminary studies and protocol development.",
+      "changed": "The discovery work helped clarify the sports segment and informed the decision to bring in a dedicated sports expert.</p><p>The reporting work also gave the team a more concrete way to discuss what the product could offer, rather than relying on a list of technical capabilities.",
+      "skills": [
+        "Customer discovery",
+        "Human-participant research",
+        "Physiological data interpretation",
+        "Product insights",
+        "Figma",
+        "Stakeholder presentations",
+        "Research translation"
+      ],
+      "evidence": [
+        {
+          "label": "Explore the Neurostellar report experience",
+          "url": "https://www.neuro-stellar.com/report"
+        },
+        {
+          "label": "Read the wearable validation white paper: From Signal Purity to Analytical Robustness",
+          "url": "https://www.researchgate.net/publication/404094692_From_Signal_Purity_to_Analytical_Robustness_Advancing_Real-World_Mental_State_Assessment_with_Consumer-Grade_Wearables"
+        }
+      ],
+      "note": "The report experience reflects work I contributed to; the published interface may include subsequent team implementation. My white-paper contribution covered prototype development, participant recruitment, preliminary studies and protocol development.",
+      "micro": "The data is interesting. What can someone actually do with it?",
+      "images": []
+    },
+    {
+      "slug": "feminaura",
+      "theme": "product",
+      "title": "Feminaura: Reflection That Feels Like Care",
+      "hook": "Designing a behavioural framework for a women's wellness product.",
+      "lead": "Wellness products ask people to pay attention to themselves. The difficult part is making that attention useful, sustainable and humane.</p><p>At Feminaura Plus, I work on the behavioural research and product experience around a menstrual wellness wearable.",
+      "problem": "A wearable can capture signals, but those signals need context. People also need a way to reflect on their experiences without turning everyday wellbeing into another task to complete.",
+      "role": "As a Behavioural Science Consultant in Product and Research, I work with the founders and cross-functional team to shape the reflection framework, research protocols and user journey.",
+      "did": "I have been developing a reflection framework that brings together psychometric approaches and wearable signals. This includes thinking through what users are asked, how responses are interpreted, and how reflection fits into the wider product experience.</p><p>I have also worked on protocol design and ethics approval, interviews and surveys, outcome measures, and the onboarding, daily reflection, assessment and feedback journey.</p><p>Alongside the research work, I review the website and communications experience through a behavioural science lens, advising on how the product explains itself and how people are invited to engage with it.",
+      "changed": "The work has helped give the product a clearer behavioural structure: what the user is being asked to notice, why they are being asked, and how that information might contribute to a more useful experience.</p><p>The internal pilot is ongoing, with an external pilot being planned. So this is a framework in development, not a finished intervention with established outcomes.",
+      "skills": [
+        "Behavioural framework design",
+        "Research protocols",
+        "Ethics",
+        "Psychometrics",
+        "User journey design",
+        "Stakeholder collaboration",
+        "Femtech"
+      ],
+      "evidence": [
+        {
+          "label": "Visit Feminaura Plus",
+          "url": "https://www.feminauraplus.com/"
+        }
+      ],
+      "note": "Some elements of the framework and pilot design are confidential and are not reproduced here.",
+      "micro": "Less tracking for the sake of tracking. More useful ways to understand yourself.",
+      "images": []
+    },
+    {
+      "slug": "website",
+      "theme": "gtm",
+      "title": "From Wireframe to Website",
+      "hook": "Building the public face of a neurotechnology startup through a few product identities.",
+      "lead": "A startup's website has a slightly unreasonable job. It has to explain a complicated product, establish trust, attract customers and keep up with whatever the product has become this month.</p><p>At Neurostellar, I owned the website and much of the company's external communication through several iterations and a product pivot.",
+      "problem": "The product and its positioning were evolving. The website needed to keep pace, explain the science without making visitors work too hard, and give the company a clearer public identity.",
+      "role": "I took ownership of the website experience, from wireframing and content to iteration and launch.",
+      "did": "I worked across the website's structure, copy and presentation, taking it through three iterations as the product and brand evolved.</p><p>I also wrote ten science-focused blog articles and produced three videos to make the product and its underlying ideas easier to understand.</p><p>The available screenshots show the earlier website and a later rebranded version. They are bookends, rather than a complete archive of every iteration.",
+      "changed": "The website became a more coherent way to explain the product and its direction. The work also gave the team a foundation for communicating technical ideas to people outside the immediate neurotechnology bubble.",
+      "skills": [
+        "Website strategy",
+        "Wireframing",
+        "Content strategy",
+        "Science communication",
+        "Brand communication",
+        "Video production"
+      ],
+      "evidence": [
+        {
+          "label": "Visit Neurostellar",
+          "url": "https://www.neuro-stellar.com/"
+        },
+        {
+          "label": "Watch the CES product video",
+          "url": "https://youtu.be/-AXoBgtrXkM?si=CkRtdCM8FL8nlXpL"
+        }
+      ],
+      "note": "The current website has evolved since my work on it. The screenshots shown here distinguish the earlier version I worked on from the later rebrand.",
+      "micro": "Explaining neurotechnology without requiring a neuroscience degree.",
+      "images": []
+    },
+    {
+      "slug": "b2b-gtm",
+      "theme": "gtm",
+      "title": "B2B Go-to-market",
+      "hook": "Taking a workplace neurofeedback programme from an idea to delivery.",
+      "lead": "A product demo can get someone's attention. A programme needs to give them a reason to keep showing up.</p><p>One of my B2B projects at Neurostellar involved designing and delivering a neurofeedback programme for the People team at an electric vehicle company.",
+      "problem": "The opportunity was to make a technical product relevant to a workplace setting, with a programme that people could participate in and a reporting process that stakeholders could understand.",
+      "role": "I worked across the programme design and delivery, including recruitment, protocol development, participant experience, reporting and coordination.",
+      "did": "I helped design the programme, recruit participants, develop the protocol and coordinate delivery across the initial cohort and two further cohorts.</p><p>I also developed a reporting workflow for the participant assessments. Using Python, Google Sheets and Figma, I automated parts of the report-generation process, reducing the time required to produce an individual report from around two hours to approximately five minutes.</p><p>Separately, I worked on Neurostellar's invite-only beta funnel: a waitlist of more than 300 people, 50 available places and a three-month cohort.",
+      "changed": "The workplace programme moved from a product opportunity to a delivered experience, with more than 50 participant reports produced.</p><p>The reporting workflow made the process considerably faster and easier to repeat. The beta funnel gave the team a structured way to manage interest and limited cohort capacity.",
+      "skills": [
+        "B2B programme design",
+        "Participant recruitment",
+        "Protocol development",
+        "Programme delivery",
+        "Python",
+        "Google Sheets",
+        "Figma",
+        "Reporting automation"
+      ],
+      "evidence": [
+        {
+          "label": "Programme reporting: 50+ participant reports."
+        },
+        {
+          "label": "Reporting workflow: approximately 2 hours to 5 minutes per report."
+        },
+        {
+          "label": "Beta funnel: 300+ people on the waitlist → 50 places → 3-month cohort."
+        }
+      ],
+      "note": "",
+      "micro": "From “we should try this” to “here is the programme, and here are the reports.”",
+      "images": []
+    },
+    {
+      "slug": "exhibitions",
+      "theme": "gtm",
+      "title": "The Exhibition Floor Is a Product Experience",
+      "hook": "GITEX, CES and Bengaluru Tech Summit.",
+      "lead": "A trade show is an experiment with a very long queue.</p><p>At Neurostellar, exhibitions were a chance to put the product in front of people, see what they understood, explain what they didn't, and work out which conversations were worth continuing.",
+      "problem": "Neurotechnology is not always easy to explain from a brochure. People need to see the product, understand what it does and have a reason to imagine using it.",
+      "role": "I worked across exhibition planning and operations, booth management, asset production, interactive demonstrations and product communication.",
+      "did": "At Bengaluru Tech Summit 2022, I supported event coordination, designed and produced event assets, and managed booth operations.</p><p>At GITEX Global 2024 and CES 2025, I worked on exhibition operations and interactive demos, explaining the product to visitors and stakeholders and supporting lead capture.</p><p>Across GITEX and CES, the team generated more than 730 leads: 250+ at GITEX and 480+ at CES. The activity also contributed to five partnership opportunities.",
+      "changed": "The exhibitions gave the team a way to demonstrate the product at scale, gather interest and start conversations with potential customers and partners.</p><p>They also made the product's communication challenges very obvious. If someone cannot understand what the product does in a live conversation, the website probably has some work to do too.",
+      "skills": [
+        "Event coordination",
+        "Exhibition operations",
+        "Booth management",
+        "Product demonstrations",
+        "Asset production",
+        "Lead capture",
+        "Stakeholder engagement"
+      ],
+      "evidence": [
+        {
+          "label": "Watch the CES product video",
+          "url": "https://youtu.be/-AXoBgtrXkM?si=CkRtdCM8FL8nlXpL"
+        }
+      ],
+      "note": "Exhibition photos and a product explanation video are included alongside this case study.",
+      "micro": "A booth, a wearable, a queue, and approximately 700 conversations.",
+      "images": []
+    },
+    {
+      "slug": "onboarding",
+      "theme": "systems",
+      "title": "Onboarding 300+ Wearable Users",
+      "hook": "Getting people from “I've signed up” to actually using the product.",
+      "lead": "A user can be excited about a product on day one and completely lost by day three. Onboarding is where that gap becomes visible.</p><p>At Neurostellar, I worked across customer experience and behavioural insights, supporting more than 300 wearable users across five field cohorts.",
+      "problem": "Users needed to understand the device, interpret their data and build a reason to return to the product. When the experience was unclear, support requests increased and engagement dropped.",
+      "role": "I worked on the onboarding and customer experience across cohorts, using support conversations and usage patterns to identify friction and improve the experience.",
+      "did": "I reviewed recurring support issues and user behaviour, then worked on changes to the onboarding experience, in-app data summaries and personalised routines.</p><p>I also tested targeted nudges across smaller user groups, adjusting timing, language and content to make the prompts more relevant.</p><p>The aim was to make the next useful action clearer, rather than simply asking users to open the app more often.",
+      "changed": "The work contributed to a reported reduction in first-week support queries and a recovery in 14-day engagement from the month-one low point. The engagement measure showed an improvement of approximately 30%.</p><p>These figures came from operational tracking rather than a controlled experiment, so I treat them as product indicators, not proof that any single change caused the improvement.",
+      "skills": [
+        "Customer experience",
+        "Onboarding",
+        "Behavioural insights",
+        "User feedback",
+        "Engagement analysis",
+        "Product iteration",
+        "Customer support"
+      ],
+      "evidence": [],
+      "note": "Historical onboarding and interface mockups are shown here. The live app is private and is not reproduced.",
+      "micro": "The goal was never another notification. It was a better reason to come back.",
+      "images": []
+    },
+    {
+      "slug": "supply-chain",
+      "theme": "systems",
+      "title": "From Prototype to 50 Units",
+      "hook": "A wearable is still a product when it is inconvenient to manufacture.",
+      "lead": "Product development has a way of introducing you to problems that do not appear in a Figma file. Fit, materials, vendors, logistics and the occasional prototype that refuses to cooperate.</p><p>At Neurostellar, I worked across prototype development and the practical work needed to move towards a small production run.",
+      "problem": "The wearable needed to move through repeated design and testing iterations before it could be produced in a form that people could actually use.",
+      "role": "I worked across prototype iteration, coordination with project partners and vendors, and the operational details involved in preparing a production run.",
+      "did": "I worked through six prototype iterations independently, followed by three further iterations with a project partner.</p><p>The work involved refining the physical design, coordinating with vendors and manufacturers, and helping manage the practical steps between a working prototype and production.</p><p>The process culminated in a 50-unit production run.",
+      "changed": "The project moved from early prototype development towards a small production batch. It also made the relationship between product design and operational decisions very tangible: a design is only useful if it can be made, delivered and used.",
+      "skills": [
+        "Prototype development",
+        "Product iteration",
+        "Vendor coordination",
+        "Manufacturing coordination",
+        "Logistics",
+        "Cross-functional project delivery"
+      ],
+      "evidence": [],
+      "note": "A photograph of me wearing one of the prototypes is included here.",
+      "micro": "Six iterations, three more with a partner, and a much better understanding of why prototypes exist.",
+      "images": []
+    },
+    {
+      "slug": "ops-layer",
+      "theme": "systems",
+      "title": "Operations Decision Layer",
+      "hook": "My circus, my monkeys. But where are the decisions written down?",
+      "lead": "Startups move quickly. Information moves even faster, usually across five different tools, three conversations and someone's memory.</p><p>I wanted to map what happens between a decision being made and the organisation actually acting on it.",
+      "problem": "Operational decisions rarely sit neatly inside one department. A hiring decision affects budgets. A product change affects supply. A customer promise affects delivery. But the information needed to understand those connections is often scattered.",
+      "role": "I developed The Invisible Layer as an independent framework for thinking about how decisions, information and accountability connect inside a startup.",
+      "did": "I mapped 28 nodes across six rings, organised around a shared ground truth. The framework connects governance, build, supply, software and AI, evidence, and commercial and service activity.</p><p>I then developed the idea further into an Operations OS: a day-to-day view where money, hiring, blockers, decisions and customer promises can be seen in relation to one another.</p><p>The proposed agent layer classifies, connects, summarises and flags information. But it does not get to quietly make consequential decisions. Anything affecting money, promises, claims or accountability requires human confirmation.</p><p>This is a proposed system and operating model, not a claim that I deployed an autonomous operations platform inside a company.",
+      "changed": "The work gave me a way to make an otherwise invisible layer of startup operations more legible. It also helped me articulate a principle I keep returning to: tools should make decisions easier to see and trace, not make responsibility disappear.",
+      "skills": [
+        "Systems thinking",
+        "Operational design",
+        "Process mapping",
+        "AI workflow design",
+        "Governance",
+        "Decision architecture",
+        "Documentation"
+      ],
+      "evidence": [
+        {
+          "label": "Read The Invisible Layer and its build plan",
+          "url": "https://aaradhana.netlify.app//the-invisible-layer/"
+        }
+      ],
+      "note": "",
+      "micro": "The work behind the work. Usually where the interesting problems are.",
+      "images": []
+    }
+  ]
+}

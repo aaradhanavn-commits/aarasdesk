@@ -1,0 +1,282 @@
+{
+  "_help": "Cards that open over the desk. Each has a title, an optional kind (yel | dark | sky for a coloured card) and blocks. Block types: p, hw (handwriting line), h3, h4, dim, sticker, quote {x,by}, btn {label, href | mail:{subject,body}}, paper {title,blocks}, links {items:[{label,href}]}, receipt {lines}, postcard {front,back,flip}, photo {label,caption}, roles (inserts the roles text from site.json), stars, lined, html {x}. {{email}} is replaced with your email.",
+  "popups": {
+    "sticky": {
+      "title": "Pssst, pass me a note if you want to get in touch.",
+      "kind": "yel",
+      "blocks": [
+        {
+          "t": "btn",
+          "label": "Pass the note",
+          "href": "#contact",
+          "plain": true
+        },
+        {
+          "t": "hw",
+          "x": "Or read the short version first:",
+          "size": 1.3
+        },
+        {
+          "t": "p",
+          "x": "I'm a behavioural scientist who works where research meets operations. I've spent four years in a startup, so I've done research, product, go-to-market and delivery, often in the same week. I finished an MSc in Behavioural Science at Glasgow in 2026, and I'm looking for my next project."
+        },
+        {
+          "t": "paper",
+          "title": "What I'm looking for",
+          "blocks": [
+            {
+              "t": "roles"
+            },
+            {
+              "t": "p",
+              "x": "Based in the UK, between London and Glasgow. [start date / availability]"
+            }
+          ]
+        },
+        {
+          "t": "links",
+          "items": [
+            {
+              "label": "Start with a project: Elite Performers, Better Questions",
+              "href": "#project-elite-performer"
+            },
+            {
+              "label": "See the journey: Timeline",
+              "href": "#watch"
+            },
+            {
+              "label": "Say hello: Contact",
+              "href": "#contact"
+            }
+          ]
+        }
+      ]
+    },
+    "tablet": {
+      "title": "The formal version.",
+      "blocks": [
+        {
+          "t": "lined"
+        },
+        {
+          "t": "btn",
+          "label": "Download CV (PDF)",
+          "href": "#",
+          "disabled": true,
+          "plain": true
+        },
+        {
+          "t": "dim",
+          "x": "Last updated [date]."
+        }
+      ]
+    },
+    "headphones": {
+      "title": "On repeat",
+      "blocks": [
+        {
+          "t": "h4",
+          "x": "Listening"
+        },
+        {
+          "t": "p",
+          "x": "[3 picks, one sentence of why each]"
+        },
+        {
+          "t": "h4",
+          "x": "Reading"
+        },
+        {
+          "t": "p",
+          "x": "[3 picks, one sentence of why each]"
+        },
+        {
+          "t": "h4",
+          "x": "Watching"
+        },
+        {
+          "t": "p",
+          "x": "[3 picks, one sentence of why each]"
+        },
+        {
+          "t": "sticker",
+          "x": "Recommended by Aara"
+        },
+        {
+          "t": "btn",
+          "label": "Suggest me a song",
+          "mail": {
+            "subject": "A song for Aara",
+            "body": "Song:\n\nArtist:\n\nWhy you might like it, or why I should:\n"
+          }
+        },
+        {
+          "t": "dim",
+          "x": "Send one with a line on why. The good ones get played on repeat."
+        }
+      ]
+    },
+    "disco": {
+      "title": "Off duty",
+      "kind": "dark",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Music that makes me move, comedy that makes me stay, and the sitcoms I rewatch. [add 3 favourites]"
+        },
+        {
+          "t": "quote",
+          "x": "“Cool cool cool cool cool. No doubt no doubt no doubt.”",
+          "by": "Jake Peralta, Brooklyn Nine-Nine"
+        },
+        {
+          "t": "quote",
+          "x": "“Holy forking shirtballs.”",
+          "by": "Eleanor Shellstrop, The Good Place"
+        },
+        {
+          "t": "quote",
+          "x": "Phil's-osophy.",
+          "by": "Phil Dunphy, Modern Family. A philosophy, apparently."
+        },
+        {
+          "t": "btn",
+          "label": "Suggest me a sitcom",
+          "mail": {
+            "subject": "A sitcom for Aara",
+            "body": "Sitcom:\n\nWhere to watch it:\n\nWhy it deserves a rewatch:\n"
+          }
+        },
+        {
+          "t": "dim",
+          "x": "Rewatch-worthy only. No laugh-track crimes."
+        }
+      ]
+    },
+    "pegasus": {
+      "title": "Myths and other worlds",
+      "kind": "sky",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "I like how every culture explains the world with a story. This is my shelf of folklore and fictional worlds. [add 1-2 favourites]"
+        },
+        {
+          "t": "stars"
+        },
+        {
+          "t": "h3",
+          "x": "Would I survive the MCU's New York?"
+        },
+        {
+          "t": "p",
+          "x": "<b>Yes, narrowly, with a spreadsheet.</b>"
+        },
+        {
+          "t": "p",
+          "x": "Escape-room instincts: I find the exit first. Calm in a crisis: yes, as long as a spreadsheet is nearby. Hand-to-hand combat: no. Staying well away from the alien portal: yes. My job is the shelter headcount."
+        },
+        {
+          "t": "h3",
+          "x": "Camp Half-Blood or Hogwarts?"
+        },
+        {
+          "t": "p",
+          "x": "<b>Camp Half-Blood, Athena cabin.</b>"
+        },
+        {
+          "t": "p",
+          "x": "I'd be sorted into Ravenclaw and then spend a term asking who keeps the incident log. Camp has strategy games, a pegasus, and no tolerance for mess. The one on my desk is not a coincidence."
+        },
+        {
+          "t": "h3",
+          "x": "Settle a debate"
+        },
+        {
+          "t": "p",
+          "x": "Got a debate that needs a ruling? Send it over and I will rule on it."
+        },
+        {
+          "t": "btn",
+          "label": "Settle a debate",
+          "mail": {
+            "subject": "A debate for Aara to settle",
+            "body": "The debate:\n\nSide A:\n\nSide B:\n\nWho is arguing with whom (optional):\n"
+          }
+        }
+      ]
+    },
+    "coo": {
+      "title": "Why Glasgow",
+      "blocks": [
+        {
+          "t": "postcard",
+          "front": "I moved here in September 2025 for the MSc, on a scholarship.",
+          "back": "I stayed for [add your reason]. The coo is a mascot, not a joke. Mostly.",
+          "flip": "Flip the postcard"
+        },
+        {
+          "t": "photo",
+          "label": "Image coming soon",
+          "caption": "[Add photo: graduating in the cloisters]",
+          "src": "",
+          "alt": ""
+        },
+        {
+          "t": "p",
+          "x": "The University of Glasgow looks like Hogwarts. I've already done my time at a gothic castle, thanks, and mine came with deadlines instead of house points."
+        }
+      ]
+    },
+    "mug": {
+      "title": "What I'm up to",
+      "blocks": [
+        {
+          "t": "hw",
+          "x": "Caffeinated beyond measure, searching for my next project.",
+          "size": 1.4
+        },
+        {
+          "t": "receipt",
+          "lines": [
+            "Right now",
+            "Feminaura Plus ........ in progress",
+            "Interhuman AI ........ in progress",
+            "Aara's Archive ........ in progress"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Open to: messy problems with real people in them."
+        },
+        {
+          "t": "btn",
+          "label": "Say hello",
+          "href": "#contact",
+          "plain": true
+        }
+      ]
+    },
+    "contact": {
+      "title": "Say hello.",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "I'm a behavioural scientist looking for my next project. Titles are flexible: give me a messy problem, a real deadline and some people to talk to, and I will get it done. Based between London and Glasgow."
+        },
+        {
+          "t": "dim",
+          "x": "No forms. Just email."
+        },
+        {
+          "t": "p",
+          "x": "Email: <a href=\"mailto:{{email}}\">{{email}}</a>"
+        },
+        {
+          "t": "p",
+          "x": "LinkedIn [url] · Instagram [handle] · X [handle]"
+        }
+      ]
+    }
+  }
+}

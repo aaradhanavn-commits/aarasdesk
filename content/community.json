@@ -1,0 +1,82 @@
+{
+  "_help": "Community page. Each cause has entries.",
+  "title": "Who I am when nobody's paying me.",
+  "intro": "Community and volunteering: a window into who you are when you're not paid to do it. Pick a cause.",
+  "stats": [
+    {
+      "n": "100",
+      "label": "volunteering hours"
+    },
+    {
+      "n": "40",
+      "label": "people on the team I led"
+    },
+    {
+      "n": "50",
+      "label": "people mentored"
+    },
+    {
+      "n": "100",
+      "label": "students at a guest talk"
+    }
+  ],
+  "causes": [
+    {
+      "name": "Wellbeing",
+      "entries": [
+        {
+          "title": "Student Wellbeing and Inclusion Ambassador",
+          "text": "Outreach and signposting, non-clinical."
+        },
+        {
+          "title": "Welfare Officer, Glasgow University Tamil Society",
+          "text": "Looking after people."
+        }
+      ]
+    },
+    {
+      "name": "Community",
+      "entries": [
+        {
+          "title": "Res-Life events volunteer",
+          "text": "Helping a new city feel like home."
+        },
+        {
+          "title": "Festival arts and events leadership",
+          "text": "A team of 40 and about 200 attendees."
+        }
+      ]
+    },
+    {
+      "name": "Sustainability",
+      "entries": [
+        {
+          "title": "Eco-Hub attendant and GUEST volunteer",
+          "text": "Sustainability and reuse."
+        }
+      ]
+    },
+    {
+      "name": "Mentoring",
+      "entries": [
+        {
+          "title": "SASTRA community outreach",
+          "text": "Mentoring 50 people, plus a guest talk to 100 students on the SDGs, startups and neurotechnology."
+        }
+      ]
+    },
+    {
+      "name": "Enterprise",
+      "entries": [
+        {
+          "title": "Entrepreneurial Lead, GDC I-NCubate",
+          "text": ""
+        },
+        {
+          "title": "Gold Volunteering Award",
+          "text": "100 volunteering hours."
+        }
+      ]
+    }
+  ]
+}

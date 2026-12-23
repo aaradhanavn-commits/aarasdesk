@@ -1,0 +1,184 @@
+{
+  "_help": "Longer page copy. banners = title, intro and accent colour at the top of each page.",
+  "banners": {
+    "laptop": {
+      "title": "Ten projects, four themes.",
+      "intro": "Each one answers a different kind of question. Some started with a research question. Some started with a customer problem. A few started with something that was very obviously not going to organise itself.",
+      "accent": "var(--violet)"
+    },
+    "whiteboard": {
+      "title": "Messy problem in, structure out.",
+      "intro": "How I structure a problem, and the four kinds of work I am usually brought in for.",
+      "accent": "#E0966A"
+    },
+    "monitor": {
+      "title": "The dashboard",
+      "intro": "The numbers that matter, each with the work behind it.",
+      "accent": "var(--violet)"
+    },
+    "watch": {
+      "title": "Nine years, one wobbly line.",
+      "intro": "What I did at each point, on the left, and what it made me, on the right. Scroll to grow the line.",
+      "accent": "#E0966A"
+    },
+    "glasses": {
+      "title": "About me",
+      "intro": "Who I am, how I think, and what I am like to work with.",
+      "accent": "#E0966A"
+    },
+    "notebook": {
+      "title": "Where I think on paper.",
+      "intro": "Aara's Archive and other writing.",
+      "accent": "var(--violet)"
+    }
+  },
+  "about": {
+    "photoLabel": "Photo coming soon",
+    "lead": "Behavioural scientist. MSc in Behavioural Science, Glasgow, 2026. Biotechnology first, then four years in a startup.",
+    "paragraphs": [
+      "I grew up curious about why people do what they do, and I studied biotechnology first. Then I spent four years in a startup learning that most problems are about people, and most of those are about how decisions connect. So I studied behavioural science properly.",
+      "I like systems that disappear when they work. I dislike mess. I find most things funnier than I should."
+    ],
+    "workWithTitle": "What I'm like to work with",
+    "workWith": [
+      "Calm under a crisis, with a spreadsheet nearby.",
+      "Curious enough to ask the awkward question, tidy enough to write down the answer."
+    ],
+    "joysTitle": "Joys",
+    "joys": [
+      "Comedy and sitcoms",
+      "Fictional worlds",
+      "World myths and folklore",
+      "Music",
+      "Escape rooms and puzzles",
+      "Coffee"
+    ],
+    "peopleSayTitle": "What people say",
+    "peopleSay": "[1-3 short quotes with name and role, with permission]",
+    "photo": {
+      "src": "",
+      "alt": ""
+    }
+  },
+  "whiteboard": {
+    "loop": [
+      "Question",
+      "Evidence",
+      "Small test",
+      "System",
+      "Story"
+    ],
+    "text": "I tend to work in a loop. Find out what's actually going on. Make a small thing. Test it on real people. Write down what changed. Repeat until it runs without me.",
+    "strengthsTitle": "Four strengths",
+    "strengthsHint": "Select a strength to see an example.",
+    "strengths": [
+      {
+        "title": "Research and evidence",
+        "text": "I ask what we know, how we know it, and how sure we are.",
+        "project": "ai-vs-human"
+      },
+      {
+        "title": "People and products",
+        "text": "I talk to the people the product is for, then bring it back to the team.",
+        "project": "elite-performer"
+      },
+      {
+        "title": "Systems and delivery",
+        "text": "I make the thing run: onboarding, vendors, reports, spreadsheets.",
+        "project": "onboarding"
+      },
+      {
+        "title": "Communication",
+        "text": "Blogs, talks, stakeholder decks, and the occasional escape-room-style puzzle.",
+        "project": "website"
+      }
+    ]
+  },
+  "notebook": {
+    "leftTitle": "Aara's Archive",
+    "leftText": "Aara's Archive is where I write about [add: topics]. Started March 2026.",
+    "leftLink": {
+      "label": "Explore the research and writing on Substack →",
+      "url": "https://aaradhanavenkatesan.substack.com/"
+    },
+    "rightTitle": "Other pieces",
+    "pieces": [
+      {
+        "label": "My dissertation and I are in a toxic relationship",
+        "url": "https://aaradhanavenkatesan.substack.com/p/my-dissertation-and-i-are-in-a-toxic"
+      },
+      {
+        "label": "Science blogs for Neurostellar: 10 posts"
+      },
+      {
+        "label": "The Invisible Layer",
+        "hash": "invisible-layer"
+      },
+      {
+        "label": "Procrastination literature review",
+        "hash": "project-procrastination"
+      }
+    ]
+  },
+  "plain": {
+    "title": "Plain view",
+    "lead": "Behavioural scientist. MSc in Behavioural Science, Glasgow, 2026. Four years in a startup before that, across research, product, go-to-market and delivery.",
+    "intro": "This is the plain view: the same content as the desk, on one page, in reading order. Each section says which desk object it comes from and what it covers.",
+    "lookingIntro": "I'm a behavioural scientist who works where research meets operations. I've done research, product, go-to-market and delivery, often in the same week, and I'm looking for my next project.",
+    "lookingFooter": "Based in the UK, between London and Glasgow. [start date / availability]",
+    "ilNote": "Part of the Operations decision layer project. A piece of thinking about how decisions connect inside a startup, not a description of any employer.",
+    "cvLine": "CV: [download link when ready]",
+    "sections": [
+      {
+        "id": "about",
+        "title": "About me",
+        "from": "On the desk: the glasses. Who I am and how I think."
+      },
+      {
+        "id": "looking",
+        "title": "What I'm looking for",
+        "from": "On the desk: the sticky note. The short version, for people in a hurry."
+      },
+      {
+        "id": "projects",
+        "title": "Projects",
+        "from": "On the desk: the laptop. Ten projects in four themes, each answering a different kind of question. Every project follows the same shape: the problem, my role, what I did, what changed."
+      },
+      {
+        "id": "work",
+        "title": "How I work and think",
+        "from": "On the desk: the whiteboard. How I structure a messy problem."
+      },
+      {
+        "id": "impact",
+        "title": "Impact, in context",
+        "from": "On the desk: the monitor. The numbers that matter, each with the work behind it. Figures marked reported are not independently verified."
+      },
+      {
+        "id": "timeline",
+        "title": "Timeline",
+        "from": "On the desk: the watch. What I did at each point, and what it made me."
+      },
+      {
+        "id": "community",
+        "title": "Community",
+        "from": "On the desk: the mirror. Who I am when I'm not being paid to be."
+      },
+      {
+        "id": "writing",
+        "title": "Writing",
+        "from": "On the desk: the notebook. Where I think on paper."
+      },
+      {
+        "id": "off",
+        "title": "Off duty",
+        "from": "On the desk: the headphones, disco ball, Pegasus and coo. What I listen to, watch and read, and where I live."
+      },
+      {
+        "id": "contact",
+        "title": "Contact and CV",
+        "from": "On the desk: the mug (what I'm up to) and the tablet (my CV)."
+      }
+    ]
+  }
+}

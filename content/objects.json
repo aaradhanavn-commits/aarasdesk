@@ -1,0 +1,192 @@
+{
+  "_help": "Click areas on the desk photo. box = [left, top, right, bottom] in a 1344 x 756 coordinate space (the photo is scaled to that). kind: scene = full page, popup = card over the desk, panel = the tidy-view control panel. Add ?debug to the URL to see the boxes.",
+  "objects": [
+    {
+      "id": "mirror",
+      "label": "Community",
+      "kind": "scene",
+      "box": [
+        660,
+        224,
+        962,
+        546
+      ],
+      "z": 1,
+      "tint": "#fbd6c0"
+    },
+    {
+      "id": "whiteboard",
+      "label": "How I work and think",
+      "kind": "scene",
+      "box": [
+        15,
+        221,
+        308,
+        447
+      ],
+      "z": 1,
+      "tint": "#ffffff"
+    },
+    {
+      "id": "sticky",
+      "label": "Read this first",
+      "kind": "popup",
+      "box": [
+        1030,
+        198,
+        1092,
+        266
+      ],
+      "z": 2
+    },
+    {
+      "id": "laptop",
+      "label": "Projects",
+      "kind": "scene",
+      "box": [
+        535,
+        398,
+        822,
+        598
+      ],
+      "z": 3,
+      "tint": "#cfe4e2"
+    },
+    {
+      "id": "monitor",
+      "label": "The dashboard",
+      "kind": "scene",
+      "box": [
+        953,
+        276,
+        1268,
+        682
+      ],
+      "z": 3,
+      "tint": "#cfe4e2"
+    },
+    {
+      "id": "notebook",
+      "label": "Writing",
+      "kind": "scene",
+      "box": [
+        892,
+        563,
+        1045,
+        610
+      ],
+      "z": 4,
+      "tint": "#e3d3bf"
+    },
+    {
+      "id": "glasses",
+      "label": "About me",
+      "kind": "scene",
+      "box": [
+        800,
+        576,
+        896,
+        620
+      ],
+      "z": 4,
+      "tint": "#fbe0c8"
+    },
+    {
+      "id": "mug",
+      "label": "What I'm up to",
+      "kind": "popup",
+      "box": [
+        485,
+        495,
+        550,
+        555
+      ],
+      "z": 4
+    },
+    {
+      "id": "headphones",
+      "label": "On repeat",
+      "kind": "popup",
+      "box": [
+        354,
+        532,
+        467,
+        592
+      ],
+      "z": 4
+    },
+    {
+      "id": "disco",
+      "label": "Off duty",
+      "kind": "popup",
+      "box": [
+        884,
+        490,
+        950,
+        572
+      ],
+      "z": 4
+    },
+    {
+      "id": "mouse",
+      "label": "Tidy view",
+      "kind": "panel",
+      "box": [
+        736,
+        611,
+        826,
+        667
+      ],
+      "z": 4
+    },
+    {
+      "id": "watch",
+      "label": "Timeline",
+      "kind": "scene",
+      "box": [
+        776,
+        618,
+        922,
+        697
+      ],
+      "z": 4,
+      "tint": "#f4cfa8"
+    },
+    {
+      "id": "tablet",
+      "label": "CV",
+      "kind": "popup",
+      "box": [
+        845,
+        640,
+        1112,
+        748
+      ],
+      "z": 5
+    },
+    {
+      "id": "coo",
+      "label": "Why Glasgow",
+      "kind": "popup",
+      "box": [
+        1038,
+        598,
+        1068,
+        646
+      ],
+      "z": 5
+    },
+    {
+      "id": "pegasus",
+      "label": "Myths and other worlds",
+      "kind": "popup",
+      "box": [
+        1068,
+        598,
+        1102,
+        646
+      ],
+      "z": 5
+    }
+  ]
+}

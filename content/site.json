@@ -1,0 +1,20 @@
+{
+  "_help": "Site-wide text. Edit freely. Text in [square brackets] shows as a dashed 'to confirm' highlight. HTML is allowed in text fields.",
+  "name": "Aaradhana Venkatesan",
+  "year": 2026,
+  "email": "aaradhana.vn@gmail.com",
+  "image": "assets/img/desk.webp",
+  "hero": {
+    "title": "Hi, I'm Aara.",
+    "lines": [
+      "<span class=\"uline\">Behavioural scientist.</span> I get curious about people, products, and the systems connecting them.",
+      "This is my desk, where questions tend to become research, prototypes, or another spreadsheet.",
+      "You look curious too. Pick an object and snoop around."
+    ]
+  },
+  "footer": {
+    "line": "Designed, built and over-caffeinated between London and Glasgow. Say hello:"
+  },
+  "rolesHtml": "<p><b>I'm not fussy about the title.</b> Give me a messy problem, a real deadline and some people to talk to, and I will get it done.</p><p>People ask about roles because a title is shorthand: it helps a stranger guess what you will do. Mine doesn't fit one box. I've done research, product, go-to-market and delivery, often in the same week, so the more useful answer is what I do: find out what is actually going on, turn it into something people can use, and make it run.</p>",
+  "connectHtml": "<section class=\"conn\"><h3>A few things that connect the projects</h3><p>I have worked with research participants, customers, founders, clinicians, engineers, designers, athletes, suppliers and people who just wanted their wearable to work.</p><p>The settings have changed. The questions tend to come back to a few things:</p><ul><li><b>What are people actually doing?</b> Not what a dashboard says they should be doing. What they understand, what they avoid, what they need and what gets in the way.</li><li><b>What does the evidence tell us?</b> And just as importantly, what does it not tell us? I like research that can survive contact with the data.</li><li><b>What happens next?</b> An insight is useful when it changes a decision, a product, a process or the way someone experiences something.</li></ul><p>That is the thread running through this desk. Research, product, communication and operations are different parts of the same job: making complicated things a little more understandable, useful and possible.</p><div class=\"paper stillc\"><h4>Still curious?</h4><p>There is more behind some of these projects than fits on a page. The useful details are in the reports, prototypes, research and working documents.</p><a class=\"btn\" href=\"https://aaradhanavenkatesan.substack.com/\" target=\"_blank\" rel=\"noopener\">Explore the research and writing</a></div><p class=\"dim\">Last updated: December 2026</p></section>"
+}

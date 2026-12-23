@@ -1,0 +1,30 @@
+{
+  "_help": "The Invisible Layer subpage (opens inside the Operations decision layer project).",
+  "url": "https://aaradhana.netlify.app//the-invisible-layer/",
+  "tabs": [
+    {
+      "title": "The idea",
+      "text": "Companies don't only run on teams, tools and processes. They run on invisible connections between decisions. When those connections live in people's heads, those people become the company's memory."
+    },
+    {
+      "title": "The full map",
+      "text": "28 nodes in six rings around the company's shared ground truth: governance, build, supply, software and AI, evidence, commercial and service. Zoom, drag, click for detail."
+    },
+    {
+      "title": "The Ops OS",
+      "text": "A day-to-day view where money, hiring, blockers, decisions and customer promises become visible and connected. An agent classifies, connects, summarises and flags. A human confirms anything that affects money, promises, claims or accountability."
+    },
+    {
+      "title": "Build plan",
+      "text": "How I would start, what I would deliberately not build first, and how someone else could use it. The full build plan is in the published piece."
+    }
+  ],
+  "rings": [
+    "Governance",
+    "Build",
+    "Supply",
+    "Software and AI",
+    "Evidence",
+    "Commercial and service"
+  ]
+}
